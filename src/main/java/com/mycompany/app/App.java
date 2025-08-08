@@ -10,9 +10,15 @@ public class App
 
     public App() {}
 
-    public static void main(String[] args) {
-        System.out.println(new App().getMessage());
-    }
+/**
+            * The main entry point of the application.
+            * Prints the message returned by {@link #getMessage()} to the standard output.
+            *
+            * @param args command line arguments (not used)
+            */
+           public static void main(String[] args) {
+               System.out.println(new App().getMessage());
+           }
 
     private final String getMessage() {
         return message;
